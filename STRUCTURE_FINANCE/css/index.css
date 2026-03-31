@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Roboto", sans-serif;
+}
+.header {
+  background-color: #4338ca;
+  display: flex;
+  padding: 16px 208px;
+  justify-content: space-between;
+  color: white;
+}
+.account-toggle {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.account-toggle button {
+  background-color: #4338ca;
+  border: none;
+  color: white;
+}
+.account-toggle p {
+  font-size: 18px;
+}
+.body {
+  margin: 64px 336px 0;
+}
+.banner {
+  background-color: #4338ca;
+  height: 124px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+.footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #4338ca;
+  display: flex;
+  padding: 24px 563px;
+  color: white;
+}
